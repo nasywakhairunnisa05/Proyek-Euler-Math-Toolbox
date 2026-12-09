@@ -11,10 +11,14 @@ Euler Math Toolbox merupakan perangkat lunak matematika yang digunakan untuk mel
 
 ## **Isi Repository**
 1. **Notebook:** Berisi file hasil pengerjaan menggunakan Euler Math Toolbox.
+   
 2. **Images:** Berisi gambar dokumentasi hasil pengerjaan.
-3. **LaTeX:** Berisi file dengan format .tex
-4. **Markdown:** Berisi dokumentasi dengan format .md
-5. **PDF:** Berisi hasil akhir tugas.
+   [![Gambar EMT](https://img.icons8.com/fluency/96/image-galeri.png)](images/)
+4. **LaTeX:** Berisi file dengan format .tex
+
+5. **Markdown:** Berisi dokumentasi dengan format .md
+
+6. **PDF:** Berisi hasil akhir tugas.
 
 ## **Tujuan**
 
