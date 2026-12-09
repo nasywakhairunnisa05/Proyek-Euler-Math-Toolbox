@@ -19,7 +19,7 @@ Euler Math Toolbox merupakan perangkat lunak matematika yang digunakan untuk mel
 5. **Markdown:** Berisi dokumentasi dengan format .md
 
 6. **PDF:** Berisi hasil akhir tugas.
-
+   [![File PDF](https://img.icons8.com/fluency/96/pdf.png)](PDF/)
 ## **Tujuan**
 
 Repository ini digunakan sebagai tempat penyimpanan, dokumentasi, dan publikasi hasil pengerjaan tugas akhir mata kuliah Aplikasi Komputer menggunakan Euler Math Toolbox
