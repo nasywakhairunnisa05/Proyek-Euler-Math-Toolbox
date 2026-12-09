@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Dokumentasi LaTeX EMT</title>
+</head>
+<body>
+    <h1>Dokumentasi LaTeX EMT</h1>
+    <p>Berikut kumpulan file LaTeX.</p>
+    <ul id="files"></ul>
+
+    <script>
+        const files = [
+            "EMT4Kalkulus.tex",
+            "EMT4Geometry.tex",
+            "EMT4Plot2D.tex",
+            "EMT4Plot3D.tex",
+            "EMT4Statistika.tex",
+            "EMT4aljabar.tex",
+            "Tugas_EMT.tex"
+        ];
+
+        const list = document.getElementById("files");
+
+        files.forEach(file => {
+            const li = document.createElement("li");
+            const a = document.createElement("a");
+            a.href = file;
+            a.textContent = file;
+            li.appendChild(a);
+            list.appendChild(li);
+        });
+    </script>
+</body>
+</html>
