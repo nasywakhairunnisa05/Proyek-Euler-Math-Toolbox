@@ -13,7 +13,7 @@ Euler Math Toolbox merupakan perangkat lunak matematika yang digunakan untuk mel
 1. **Notebook:** Berisi file hasil pengerjaan menggunakan Euler Math Toolbox.
     [![Notebook](https://img.shields.io/badge/Notebook-EMT-orange?logo=jupyter)](en/)
 2. **Images:** Berisi gambar dokumentasi hasil pengerjaan.
-   [![Gambar EMT](https://img.icons8.com/fluency/96/image-galeri.png)](images/)
+   [![Gambar EMT](https://img.shields.io/badge/Gambar-EMT-blue?logo=googlephotos)](images/)
 4. **LaTeX:** Berisi file dengan format .tex
    [![LaTex](https://img.shields.io/badge/Dokumentasi-LaTeX-green?logo=LaTeX)](LaTeX/)
 5. **Markdown:** Berisi dokumentasi dengan format .md
