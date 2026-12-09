@@ -1,77 +1,104 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dokumentasi Euler Math Toolbox</title>
-<style>
-body {
-    font-family: Arial, sans-serif;
-    margin: 25px;
-    background: #f5f5f5;
-}
-h1 {
-    text-align: center;
-}
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 15px;
-}
-.item {
-    background: white;
-    padding: 10px;
-    border-radius: 8px;
-}
-.item img {
-    width: 100%;
-    height: auto;
-}
-.item p {
-    text-align: center;
-    font-size: 13px;
-}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyek Euler Math Toolbox</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 820px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #1f2937;
+      background-color: #f9fafb;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h1, h2 {
+      margin-top: 0;
+      color: #111827;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 10px 16px;
+      background: #2563eb;
+      color: #ffffff;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .btn:hover {
+      background: #1d4ed8;
+      text-decoration: none;
+    }
+  </style>
 </head>
 <body>
+  <div class="card">
+    <h1>Proyek Euler Math Toolbox</h1>
+    <p>
+      Dokumentasi dan arsip pengerjaan tugas kuliah Aplikasi Komputer menggunakan
+      <strong>Euler Math Toolbox (EMT)</strong> untuk komputasi numerik, simbolik,
+      visualisasi grafik, serta penyusunan laporan.
+    </p>
+    <a class="btn" href="https://github.com/runnisa05/Proyek-Euler-Math-Toolbox">
+      Buka Repositori GitHub
+    </a>
+  </div>
 
-<h1>Dokumentasi Euler Math Toolbox</h1>
-<p>Kumpulan dokumentasi gambar penggunaan Euler Math Toolbox.</p>
+  <div class="card">
+    <h2>Isi Repository</h2>
+    <ul>
+      <li>
+        <strong>Notebook (.en):</strong> File hasil pengerjaan di Euler Math Toolbox.
+        — <a href="./en/">Lihat Folder</a>
+      </li>
+      <li>
+        <strong>Images:</strong> Gambar tangkapan layar dan grafik dokumentasi.
+        — <a href="./images/">Lihat Gambar</a>
+      </li>
+      <li>
+        <strong>LaTeX (.tex):</strong> Naskah atau rumus matematika format TeX/LaTeX.
+        — <a href="./tex/">Lihat File TeX</a>
+      </li>
+      <li>
+        <strong>Markdown (.md):</strong> Catatan dan dokumentasi teks Markdown.
+        — <a href="./README.md">Baca README</a>
+      </li>
+      <li>
+        <strong>PDF:</strong> Dokumen hasil akhir tugas.
+        — <a href="./PDF/">Lihat File PDF</a>
+      </li>
+    </ul>
+  </div>
 
-<div class="gallery" id="gallery"></div>
-
-<script>
-const files = [];
-
-for (let i = 1; i <= 38; i++) {
-    files.push("EMT4Geometry-" + String(i).padStart(3, "0") + ".png");
-}
-
-for (let i = 1; i <= 150; i++) {
-    files.push("EMT4Plot2D-" + String(i).padStart(3, "0") + ".png");
-}
-
-files.push("image001.png", "image002.png");
-
-const gallery = document.getElementById("gallery");
-
-files.forEach(file => {
-    const item = document.createElement("div");
-    item.className = "item";
-
-    const img = document.createElement("img");
-    img.src = file;
-    img.alt = file;
-    img.loading = "lazy";
-
-    const caption = document.createElement("p");
-    caption.textContent = file;
-
-    item.appendChild(img);
-    item.appendChild(caption);
-    gallery.appendChild(item);
-});
-</script>
-
+  <div class="card">
+    <h2>Tujuan</h2>
+    <p>
+      Menyimpan, merapikan, dan mempublikasikan seluruh bahan praktikum serta tugas
+      berbasis Euler Math Toolbox agar mudah diakses dan ditinjau kembali.
+    </p>
+  </div>
 </body>
 </html>
