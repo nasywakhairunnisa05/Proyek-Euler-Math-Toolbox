@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Notebook EMT</title>
+</head>
+<body>
+    <h1>Dokumentasi Notebook EMT</h1>
+    <ul id="files"></ul>
+
+    <script>
+        const files = [
+            "EMT4Geometry.en",
+            "EMT4Kalkulus.en",
+           "EMT4Plot2D.en",
+           "EMT4Plot3D.en",
+           "EMT4Statistika.en",
+           "EMT4aljabar.en",
+           "Tugas_EMT.en"
+        ];
+
+        const list = document.getElementById("files");
+
+        files.forEach(file => {
+            const li = document.createElement("li");
+            const a = document.createElement("a");
+            a.href = file;
+            a.textContent = file;
+            li.appendChild(a);
+            list.appendChild(li);
+        });
+    </script>
+</body>
+</html>
