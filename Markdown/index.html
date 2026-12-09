@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Dokumentasi Markdown EMT</title>
+</head>
+<body>
+    <h1>Dokumentasi Markdown EMT</h1>
+    <p>Berikut kumpulan file Markdown.</p>
+    <ul id="files"></ul>
+
+    <script>
+        const files = [
+            "EMT4Geometry.md",
+            "EMT4Kalkulus.md",
+            "EMT4Plot2D.md",
+          "EMT4Plot3D.md",
+          "EMT4Statistika.md",
+          "EMT4aljabar.md",
+          "Tugas_EMT.md"
+        ];
+
+        const list = document.getElementById("files");
+
+        files.forEach(file => {
+            const li = document.createElement("li");
+            const a = document.createElement("a");
+            a.href = file;
+            a.textContent = file;
+            li.appendChild(a);
+            list.appendChild(li);
+        });
+    </script>
+</body>
+</html>
