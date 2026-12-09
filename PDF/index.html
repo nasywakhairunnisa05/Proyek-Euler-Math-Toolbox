@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Dokumentasi PDF EMT</title>
+<style>
+body { font-family: Arial; margin: 30px; }
+li { margin: 15px 0; }
+</style>
+</head>
+<body>
+<h1>Dokumentasi PDF EMT</h1>
+<p>Berikut kumpulan hasil pengerjaan Euler Math Toolbox.</p>
+<ul id="pdf-list"></ul>
+<script>
+const files = [
+"EMT-untuk-Aljabar.pdf",
+"EMT-2D.pdf",
+"EMT-3D.pdf",
+"EMT-Geometri.pdf",
+"EMT-Kalkulus.pdf",
+"EMT-Statistika.pdf",
+"Pendahuluan-dan-Cara-Kerja-EMT.pdf"
+];
+const list = document.getElementById("pdf-list");
+files.forEach(file => {
+  const li = document.createElement("li");
+  const a = document.createElement("a");
+  a.href = file;
+  a.textContent = file;
+  a.target = "_blank";
+  li.appendChild(a);
+  list.appendChild(li);
+});
+</script>
+</body>
+</html>
